@@ -30,5 +30,5 @@ return [
 		[ 'Kan jeg nå at få gaven inden jul?', 'Det afhænger af butikken. Leveringstiden står hos butikken, og butikkens sidste bestillingsdato før jul findes på deres egne sider. Bestil i god tid, især hvis gaven skal sendes til en anden adresse eller afhentes et andet sted. Spørg butikken, hvis du er i tvivl om, hvornår pakken er fremme.' ],
 		[ 'Kan julegaven byttes efter jul?', 'Butikkernes regler for bytte er forskellige. Mange tilbyder forlænget bytteret på julegaver, men vilkårene står hos den enkelte butik og kan ændre sig. Gem ordrebekræftelsen eller bed om en byttebon, så hun kan bytte, hvis noget ikke passer. Det er en god idé at tage et billede af kvitteringen.' ],
 	],
-	'related'     => [ 'julegaveideer-til-hende', 'parfume-som-julegave', 'julegave-under-500-kr' ],
+	'related'     => [ 'julegaveideer', 'parfume-som-julegave', 'julegave-under-500-kr' ],
 ];

@@ -6,6 +6,7 @@ return [
 	'seo_title'   => 'Julegaveidéer til hende {year} → {n} gaver inden for skønhed',
 	'description' => 'Julegaveidéer til hende: parfume, hudpleje, makeup, hårpleje og lækkerier til badet fra de butikker, vi samarbejder med. Se dagens priser.',
 	'occasion'    => 'jul',
+	'aliases'     => [ 'julegaveideer-til-hende' ],
 	'hub'         => true,
 	'order'       => 0,
 	'intro'       => '<p>Hvad giver man hende i julegave, når målet er noget, hun faktisk glæder sig til at pakke ud? Skønhed og pleje er et af de sikreste valg: en duft, en cremet læbestift, en serum, der får lov at stå fremme på badeværelset, eller et godt hårprodukt, hun ikke selv ville unde sig.</p><p>Her har vi samlet idéer fra de butikker, vi samarbejder med, fordelt på typer og budgetter. Vælg en side herunder, hvis du kender modtageren, eller bladr videre og find inspiration. Priserne opdateres hver dag, og varerne er på lager.</p>',

@@ -30,5 +30,5 @@ return [
 		[ 'Kan jeg nå at få gaven inden jul?', 'Det afhænger af butikken. Leveringstiden står hos butikken, og butikkens sidste bestillingsdato før jul findes på deres egne sider. Bestil i god tid, især hvis gaven skal sendes til en anden adresse end din egen. Spørg butikken, hvis du er i tvivl.' ],
 		[ 'Kan julegaven byttes efter jul?', 'Butikkernes regler for bytte er forskellige. Mange tilbyder forlænget bytteret på julegaver, men vilkårene står hos den enkelte butik og kan ændre sig. Gem ordrebekræftelsen eller bed om en byttebon, så hun kan bytte, hvis noget ikke passer til hende.' ],
 	],
-	'related'     => [ 'julegave-under-200-kr', 'julegave-til-teenagepigen', 'julegaveideer-til-hende' ],
+	'related'     => [ 'julegave-under-200-kr', 'julegave-til-teenagepigen', 'julegaveideer' ],
 ];
