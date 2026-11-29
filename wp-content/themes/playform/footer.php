@@ -35,6 +35,7 @@
 			<div class="foot__col">
 				<span class="foot__title">Læs mere</span>
 				<a href="<?php echo esc_url( playform_guide_url() ); ?>">Alle købsguides</a>
+				<?php if ( function_exists( 'playform_gift_hub' ) && ( $pf_gh = playform_gift_hub( 'jul' ) ) ) : ?><a href="<?php echo esc_url( playform_gift_url( $pf_gh ) ); ?>"><?php echo esc_html( playform_gift_occasions()['jul']['eyebrow'] ); ?></a><?php endif; ?>
 				<a href="<?php echo esc_url( home_url( '/viden/' ) ); ?>">Artikler</a>
 			</div>
 			<div class="foot__col">
