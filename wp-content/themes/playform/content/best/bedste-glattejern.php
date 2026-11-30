@@ -1,6 +1,7 @@
 <?php
 /**
  * Ny guide: bedste glattejern. Artikelfoto: Pexels 35267456.
+ * 30. nov. 2026: BaByliss Salon Straight 235 ST391E var ikke på lager og er skiftet til BaByliss Bronze Shimmer 235 ST598E.
  * Fakta om produkterne kommer kun fra produktdata (feed 24. nov. 2026). Vi har ikke selv afprøvet produkterne.
  */
 defined( 'ABSPATH' ) || exit;
@@ -63,18 +64,18 @@ HTML,
 			'less'    => [ 'Dig, der vil have det helt billige' ],
 		],
 		[
-			'ean'     => '3030050154290',
-			'price'   => 699,
-			'name'    => 'BaByliss Glattejern Salon Straight 235 ST391E',
+			'ean'     => '3030050153880',
+			'price'   => 599,
+			'name'    => 'BaByliss Glattejern Bronze Shimmer 235 ST598E',
 			'role'    => 'Salon-feeling',
 			'reviews' => [],
-			'verdict' => 'Keramisk glattejern med satinbelægning, slanke 24 mm plader, hurtig opvarmning, temperaturkontrol og drejeledning.',
+			'verdict' => 'Glattejern med Advanced Ceramics-varmesystem, tre faste temperaturer op til 235 grader og hurtig opvarmning.',
 			'why'     => <<<'HTML'
-<p>BaByliss Salon Straight 235 er et mere ambitiøst glattejern. Det har keramiske plader med satinbelægning, og pladerne er slanke, 24 mm, så de også er gode til at lave en let bølge eller til at style pandehår.</p>
-<p>Opvarmningen er hurtig, og temperaturen kan reguleres. Drejeledningen gør det nemmere at styre jernet rundt i håret, og der følger en varmebestandig måtte med.</p>
-<p>Passer til dig, der styler hår ofte og vil have et jern med mange praktiske detaljer.</p>
+<p>BaByliss Bronze Shimmer 235 er et skridt op fra basisjernene. Varmesystemet hedder Advanced Ceramics, og jernet er lavet til at give glat og blødt hår uden at rive i lokkerne, mens du fører det igennem.</p>
+<p>Du vælger mellem tre temperaturer: 180, 200 og 235 grader. Det gør det nemt at holde dig til den laveste, hvis dit hår er fint eller farvet, og kun skrue op, når tykt hår kræver det. Jernet varmer hurtigt op, så det passer godt til travle morgener.</p>
+<p>Passer til dig, der glatter håret ofte og vil have et jern med lidt mere styr på varmen end de billigste modeller.</p>
 HTML,
-			'good'    => [ 'Dig, der styler tit', 'Bølger og glatning', 'Temperaturkontrol' ],
+			'good'    => [ 'Dig, der glatter håret tit', 'Valg mellem tre temperaturer', 'Hurtig opvarmning' ],
 			'less'    => [ 'Dig, der kun vil bruge penge på et basisjern' ],
 		],
 		[

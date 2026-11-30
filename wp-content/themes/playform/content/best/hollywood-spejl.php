@@ -2,6 +2,7 @@
 /**
  * Omskrevet fra det gamle myappeal.dk (/hollywood-spejl/, 2022). Ny tekst og nye produkter.
  * 23. nov. 2026: Gillian Jones Hollywood Mirror With Adjustable Lights og UNIQ Hollywood Trifold var ikke på lager. Skiftet til Gillian Jones Hollywood Panel Spejl og UNIQ Hollywood Makeupspejl (rosaguld; vi ved ikke, om den er tredelt, så teksten nævner det ikke).
+ * 30. nov. 2026: Gillian Jones Hollywood Panel Spejl var ikke på lager og er fjernet; intet andet spejl på lager er med sikkerhed et Hollywood-spejl med pærer.
  * Fakta om produkterne kommer kun fra butikkernes produktdata (feed 9. nov. 2026). Vi har ikke selv afprøvet produkterne.
  */
 defined( 'ABSPATH' ) || exit;
@@ -10,12 +11,12 @@ return [
 	'slug'     => 'hollywood-spejl',
 	'date'     => '2022-11-10 10:00:00',
 	'keyword'  => 'Hollywood-spejl',
-	'title'    => 'Hollywood-spejl: Vores bud på de 5 bedste makeupspejle med pærer',
-	'excerpt'  => 'Et Hollywood-spejl med pærer hele vejen rundt giver jævnt lys i ansigtet, så makeuppen sidder rigtigt. Her er vores bud på de 5 bedste Hollywood-spejle fra de butikker, vi samarbejder med.',
+	'title'    => 'Hollywood-spejl: Vores bud på de 4 bedste makeupspejle med pærer',
+	'excerpt'  => 'Et Hollywood-spejl med pærer hele vejen rundt giver jævnt lys i ansigtet, så makeuppen sidder rigtigt. Her er vores bud på de 4 bedste Hollywood-spejle fra de butikker, vi samarbejder med.',
 	'more_cat' => 'makeupspejl',
 	'intro'    => <<<'HTML'
 <p>Kender du det? Makeuppen ser fin ud på badeværelset, men i dagslys er der en skarp kant ved kæben, eller rougen sidder skævt. Det er sjældent din teknik, der driller. Det er lyset. En loftslampe kaster skygger ned over øjne og kinder, og så ser du ikke det hele.</p>
-<p>Et Hollywood-spejl løser det med en ramme af pærer, der lyser dit ansigt op forfra og fra siderne. Det er det samme princip, som makeupartister bruger backstage. Herunder er vores bud på de 5 bedste Hollywood-spejle fra de butikker, vi samarbejder med – fra det lille spejl, der kan køre på batteri, til spejlet med flere lystoner på makeupbordet.</p>
+<p>Et Hollywood-spejl løser det med en ramme af pærer, der lyser dit ansigt op forfra og fra siderne. Det er det samme princip, som makeupartister bruger backstage. Herunder er vores bud på de 4 bedste Hollywood-spejle fra de butikker, vi samarbejder med – fra det lille spejl, der kan køre på batteri, til spejlet med flere lystoner på makeupbordet.</p>
 HTML,
 	'picks'    => [
 		[
@@ -31,21 +32,6 @@ HTML,
 <p>Spejlet kan drejes hele vejen rundt, så du finder den rigtige vinkel. Det kompakte hvide design passer på de fleste makeupborde og findes også i sort.</p>
 HTML,
 			'good'    => [ 'Daglig makeup ved bordet', 'Dig, der vil kunne skifte lystone', 'Hvid eller sort indretning' ],
-			'less'    => [ 'Dig, der vil have forstørrelse i samme spejl' ],
-		],
-		[
-			'ean'     => '5713982009668',
-			'price'   => 220,
-			'name'    => 'Gillian Jones Hollywood Panel Spejl',
-			'role'    => 'Stilrent panelspejl',
-			'reviews' => [],
-			'verdict' => 'Stilrent Hollywood-spejl med kraftigt LED-lys, touch-betjening og USB-opladning.',
-			'why'     => <<<'HTML'
-<p>Gillian Jones Hollywood Panel Spejl er til dig, der vil have backstage-følelsen uden et stort og tungt spejl på bordet. Udtrykket er enkelt og stilrent, så det passer ind, uanset om det skal stå i soveværelset eller på hylden i badeværelset.</p>
-<p>Lyset er kraftigt LED-lys, og du betjener det med touch. Det giver et klart lys i ansigtet, når du lægger makeup, former bryn eller går i gang med aftenens hudpleje.</p>
-<p>Spejlet lades op via USB, så du ikke er bundet til en stikkontakt ved siden af spejlet. Det gør det nemt at flytte rundt på det, hvor lyset i rummet er bedst.</p>
-HTML,
-			'good'    => [ 'Makeup, bryn og hudpleje', 'Steder uden stikkontakt i nærheden', 'Enkel indretning' ],
 			'less'    => [ 'Dig, der vil have forstørrelse i samme spejl' ],
 		],
 		[

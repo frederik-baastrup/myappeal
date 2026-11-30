@@ -2,6 +2,7 @@
 /**
  * Omskrevet fra det gamle myappeal.dk (/haarfjerner-til-ansigtet/, 2022). Ny tekst og nye produkter.
  * Kun 2 modeller: 17. nov. 2026 var ansigtsepilatoren (Braun Face 810) og Maxgroom-trimmeren ikke på lager. Trimmeren er skiftet til Braun Face Hair Trimmer; der fandtes ingen ansigtsepilator på lager, så epilatorvalget er fjernet.
+ * 30. nov. 2026: Philips Lumea IPL 9000 var ikke på lager og er skiftet til Beurer Beauty Ansigtstrimmer HL 16. De IPL-apparater, der er på lager (Beurer IPL 5500/7800), nævner ikke ansigtet i produktdata, så der er intet IPL-valg.
  * Fakta om produkterne kommer kun fra butikkernes produktdata. Vi har ikke selv afprøvet produkterne.
  */
 defined( 'ABSPATH' ) || exit;
@@ -15,29 +16,29 @@ return [
 	'more_cat' => 'haarfjerning',
 	'intro'    => <<<'HTML'
 <p>Næsten alle har fine hår i ansigtet, og hos mange bliver de mere synlige med alderen. Det kan være dun på kinderne, der fanger foundation, et par mørke hår på hagen eller en skygge på overlæben. Det er helt normalt – men det er også helt i orden at ville have dem væk.</p>
-<p>Huden i ansigtet er tyndere og mere følsom end på benene, så det betaler sig at bruge et apparat, der er lavet til ansigtet. Der er tre veje: IPL, epilering og trimning. Herunder er vores bud på et apparat til IPL og et til trimning fra de butikker, vi samarbejder med, og nederst forklarer vi forskellen på alle tre metoder, så du kan vælge den, der passer til dig.</p>
+<p>Huden i ansigtet er tyndere og mere følsom end på benene, så det betaler sig at bruge et apparat, der er lavet til ansigtet. Der er tre veje: IPL, epilering og trimning. Herunder er vores bud på to trimmere, der er lavet til ansigtet, fra de butikker, vi samarbejder med, og nederst forklarer vi forskellen på alle tre metoder, så du kan vælge den, der passer til dig.</p>
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '8720689016827',
-			'price'   => 4111,
-			'name'    => 'Philips Lumea IPL 9000 Series BRI955/00',
+			'ean'     => '4211125576127',
+			'price'   => 199,
+			'name'    => 'Beurer Beauty Ansigtstrimmer HL 16',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
-			'verdict' => 'Ledningsfri IPL med SmartSkin-sensor og tre tilbehørsdele til krop, ansigt og præcision.',
+			'verdict' => 'Lille ansigtstrimmer fra Beurer til fine hår i ansigtet, øjenbryn, ører og næse – med LED-lys, så du kan se, hvad du gør.',
 			'why'     => <<<'HTML'
-<p>Vil du fjerne hår i ansigtet med lys i stedet for at gøre det igen og igen, er Philips Lumea IPL 9000 et gennemtænkt bud. Den kommer med tre tilbehørsdele, og én af dem er lavet specifikt til ansigtet. De andre to er til krop og præcisionsområder, så du får en samlet løsning.</p>
-<p>En SmartSkin-sensor og SenseIQ hjælper med at vælge den rette indstilling, og appen guider dig gennem behandlingerne. Apparatet er ledningsfrit, så du kan bevæge dig frit.</p>
-<p>IPL egner sig ikke til alle hud- og hårfarver, og der er områder i ansigtet, hvor det ikke må bruges. Læs producentens anvisning grundigt, før du går i gang.</p>
+<p>Beurer HL 16 er lavet til at fjerne uønskede hår i ansigtet, og den kan også bruges til at rette øjenbrynene til og til hår i ører og næse. Du får altså ét lille apparat til flere af de steder, hvor en almindelig ladyshave er for stor.</p>
+<p>Trimmeren har LED-lys, der lyser op, hvor du arbejder. Det er en fordel ved fine, lyse dun på kinderne og overlæben, som kan være svære at se i spejlet. Som alle trimmere klipper den hårene ved huden i stedet for at trække dem ud, så den er skånsom og gør ikke ondt.</p>
+<p>Hårene kommer hurtigere igen end efter epilering eller IPL, så du skal regne med at bruge den jævnligt.</p>
 HTML,
-			'good'    => [ 'Langsigtet reduktion i stedet for daglig fjernelse', 'Både ansigt og krop', 'Dig, der kan lide en app til at guide dig' ],
-			'less'    => [ 'Meget lyse, røde eller grå hår', 'Lille budget' ],
+			'good'    => [ 'Ansigt, bryn, ører og næse', 'Fine dun, der er svære at se', 'Smertefri hårfjerning' ],
+			'less'    => [ 'Dig, der vil have glat hud i flere uger' ],
 		],
 		[
 			'ean'     => '4210201313908',
 			'price'   => 249,
 			'name'    => 'Braun Face Hair Trimmer',
-			'role'    => 'Bedst til trimning',
+			'role'    => 'Enkel ansigtstrimmer',
 			'reviews' => [],
 			'verdict' => 'Trimmer fra Braun, der er lavet til hårene i ansigtet – det enkle og smertefri alternativ til IPL.',
 			'why'     => <<<'HTML'

@@ -1,6 +1,7 @@
 <?php
 /**
  * Ny guide: bedste tørshampoo. Artikelfoto: Pexels 7440128.
+ * 30. nov. 2026: Colab Dry Shampoo Original var ikke på lager. Valget beholdes med duftvarianterne i 'eans' (samme 200 ml-tørshampoo, første er på lager).
  * Fakta om produkterne kommer kun fra produktdata (feed 24. nov. 2026). Vi har ikke selv afprøvet produkterne.
  */
 defined( 'ABSPATH' ) || exit;
@@ -33,14 +34,15 @@ HTML,
 			'less'    => [ 'Dig, der leder efter et særligt luksus-produkt' ],
 		],
 		[
-			'ean'     => '5016155119806',
-			'price'   => 34,
-			'name'    => 'Colab Dry Shampoo Original 200 ml',
+			'ean'     => '5016155120017',
+			'eans'    => [ '5016155120017', '5016155119868', '5016155128518', '5016155243426', '5016155119806' ],
+			'price'   => 27,
+			'name'    => 'Colab Dry Shampoo 200 ml',
 			'role'    => 'Vegansk valg',
 			'reviews' => [],
-			'verdict' => 'Vegansk tørshampoo, der optager olie og efterlader håret frisk og rent – perfekt, før du skal ud.',
+			'verdict' => 'Vegansk tørshampoo, der optager olie og efterlader håret frisk og rent – godt til de dage, hvor du skal hurtigt ud.',
 			'why'     => <<<'HTML'
-<p>Colab Original er til dig, der foretrækker veganske produkter, men ikke vil betale meget. Den optager olie, så håret føles rent og frisk, og den er lavet til de travle dage, hvor du har brug for et hurtigt løft inden du skal ud ad døren.</p>
+<p>Colab Dry Shampoo er til dig, der foretrækker veganske produkter, men ikke vil betale meget. Den optager olie, så håret føles rent og frisk, og den er lavet til de travle dage, hvor du har brug for et hurtigt løft inden du skal ud ad døren.</p>
 <p>Prisen er lav, og dåsen er på 200 ml. Colab laver desuden andre varianter, blandt andet en Extreme Volume-udgave, hvis du gerne vil have mere fylde i håret.</p>
 <p>Vælger du den, så ryst dåsen godt, hold den i afstand fra håret og børst igennem bagefter.</p>
 HTML,

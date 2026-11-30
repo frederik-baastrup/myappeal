@@ -1,6 +1,7 @@
 <?php
 /**
  * Ny guide: bedste-ansigtsrenseboerste. Artikelfoto: Pexels 8142194.
+ * 30. nov. 2026: Revlon Ultimate Glow Sonic Ansigtsbørste var ikke på sitet (Med24 har den, men butikskategorien "Ansigtsbørste" er ikke i Med24's category_map) og er fjernet; ingen anden elektrisk ansigtsbørste på lager.
  * Fakta om produkterne kommer kun fra produktdata (feed 24. nov. 2026). Vi har ikke selv afprøvet produkterne.
  */
 defined( 'ABSPATH' ) || exit;
@@ -9,12 +10,12 @@ return [
 	'slug'     => 'bedste-ansigtsrenseboerste',
 	'date'     => '2026-11-25 10:00:00',
 	'keyword'  => 'ansigtsrensebørste',
-	'title'    => 'Bedste ansigtsrensebørste: Vores bud på de 5 bedste ansigtsrensebørster',
+	'title'    => 'Bedste ansigtsrensebørste: Vores bud på de 4 bedste ansigtsrensebørster',
 	'excerpt'  => 'En elektrisk ansigtsrensebørste gør din rens mere grundig. Her er vores bud på den bedste ansigtsrensebørste fra de butikker, vi samarbejder med, til både sart og almindelig hud.',
 	'more_cat' => '',
 	'intro'    => <<<'HTML'
 <p>En elektrisk ansigtsrensebørste hjælper din rens med at komme i dybden. Små børster roterer eller vibrerer og løsner makeup, solcreme og døgnets snavs, så det er nemmere at skylle væk. Mange oplever, at huden føles renere og mere frisk, især hvis de bruger meget makeup.</p>
-<p>Her er vores bud på den bedste ansigtsrensebørste fra de butikker, vi samarbejder med. Alle fem er elektriske, og de dækker både den enkle daglige model og de mere avancerede med flere børstehoveder og app. Nederst får du råd til at vælge rigtigt og bruge børsten skånsomt.</p>
+<p>Her er vores bud på den bedste ansigtsrensebørste fra de butikker, vi samarbejder med. Alle fire er elektriske, og de dækker både den enkle daglige model og de mere avancerede med flere børstehoveder og app. Nederst får du råd til at vælge rigtigt og bruge børsten skånsomt.</p>
 HTML,
 	'picks'    => [
 		[
@@ -44,20 +45,6 @@ HTML,
 HTML,
 			'good'    => [ 'Første ansigtsbørste', 'Daglig rens', 'Enkel at bruge' ],
 			'less'    => [ 'Dig, der vil have flere børstehoveder og funktioner' ],
-		],
-		[
-			'ean'     => '0761318135388',
-			'price'   => 267,
-			'name'    => 'Revlon Ultimate Glow Rense og Make-up Sonic Ansigtsbørste',
-			'role'    => 'Sonic til rens og makeup',
-			'reviews' => [],
-			'verdict' => 'Sonic ansigtsbørste, der kan bruges både til rens og til at føre makeup på.',
-			'why'     => <<<'HTML'
-<p>Revlon Ultimate Glow bruger sonic-teknologi, hvor børsten oscillerer i høj fart. Den er lavet både til at rense ansigtet og til at hjælpe med makeup.</p>
-<p>Passer til dig, der vil have en børste i den billigere ende, som kan mere end bare rens.</p>
-HTML,
-			'good'    => [ 'Rens og makeup', 'Sonic-teknologi', 'Rimelig pris' ],
-			'less'    => [ 'Dig, der vil have børstehoveder til forskellige hudtyper' ],
 		],
 		[
 			'ean'     => '5010777145571',
