@@ -76,4 +76,4 @@ Matomo via WordPress-pluginnet "Matomo Analytics", hvis det installeres – `inc
 
 Én fuld import i døgnet (kl. 05:30; 17:30-kørslen springes over i `Cli::import`, `--force` tvinger), feeds over 50 MB højst én gang i døgnet, varer under 100 kr kun med, når de er på tilbud (`Config::min_price()`, `Importer::too_cheap()`), udsolgt hos alle butikker i over 60 dage → kladde (`ProductSync::daily_cleanup()`), prishistorik over 12 mdr. slettes, WooCommerce Admin/Analytics slået fra (`inc/bots.php`). Robot-403 må aldrig caches. Proshop og HvidevareShoppen er fjernet. 27. nov. 2026: mindstepris 150 kr og udsolgt i over 30 dage → slettes helt (se "Shop + købsguides").
 
-**Købsguides (ejerens ønske 6. dec. 2026):** 3–7 modeller pr. guide, afhængigt af hvad der giver mening for emnet. Titlen gentager ikke "bedste" (`playform_guide_subtitle()`: "Bedste X: Vores top N").
+**Købsguides (ejerens ønske 6. dec. 2026):** 3–7 modeller pr. guide, afhængigt af hvad der giver mening for emnet. Titlen gentager ikke søgeordet (`playform_guide_subtitle()`: "Bedste knivblok: Vores bud på de 5 bedste", ikke "… bedste knivblokke").
