@@ -60,17 +60,18 @@ HTML,
 			'less'    => [ 'Dig, der allerede har lak og lampe og bare mangler en farve' ],
 		],
 		[
-			'ean'     => '5712568003069',
+			'ean'     => '5712568003410',
+			'eans'    => [ '5712568003403', '5712568003328', '5712568003335', '5712568003366', '5712568003380', '5712568003304', '5712568003229', '5712568003069' ],
 			'price'   => 69,
-			'name'    => 'Nailfreak Gel Polish Pretty Basic 208 – 15 ml',
+			'name'    => 'Nailfreak Gel Polish – 15 ml',
 			'role'    => 'Stor flaske',
 			'reviews' => [],
 			'verdict' => 'En gellak i en stor flaske på 15 ml, så den rækker til mange manicurer.',
 			'why'     => <<<'HTML'
-<p>Nailfreak Gel Polish kommer i en flaske på 15 ml, som er større end de fleste. Det er en fordel, hvis du lakerer ofte, eller hvis du vælger en farve, du ved, du kommer til at bruge meget. Pretty Basic er navnet på nuancen, og den hører til i den neutrale, hverdagsvenlige ende.</p>
+<p>Nailfreak Gel Polish kommer i en flaske på 15 ml, som er større end de fleste. Det er en fordel, hvis du lakerer ofte, eller hvis du vælger en farve, du ved, du kommer til at bruge meget. Serien findes i flere nuancer, så du kan vælge en, der passer til din stil.</p>
 <p>Som alle gellakker skal den hærdes i en lampe mellem hvert lag, og du skal bruge base- og topcoat til den. Regn derfor med at købe de to ting separat, hvis du ikke allerede har dem.</p>
 HTML,
-			'good'    => [ 'Dem, der lakerer tit', 'Neutral hverdagsfarve', 'Mere lak for pengene' ],
+			'good'    => [ 'Dem, der lakerer tit', 'Flere nuancer i samme serie', 'Mere lak for pengene' ],
 			'less'    => [ 'Dig, der vil have base, farve og top i samme flaske' ],
 		],
 		[

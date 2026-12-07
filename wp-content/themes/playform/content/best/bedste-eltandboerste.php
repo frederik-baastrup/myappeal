@@ -63,15 +63,16 @@ HTML,
 			'less'    => [ 'Dem, der vil have den billigste løsning' ],
 		],
 		[
-			'ean'     => '8006540730898',
+			'ean'     => '8006540730843',
+			'eans'    => [ '8006540730935', '8006540730898' ],
 			'price'   => 799,
-			'name'    => 'Oral-B iO3S Elektrisk Tandbørste Matt Black',
+			'name'    => 'Oral-B iO3S Elektrisk Tandbørste',
 			'role'    => 'iO-teknologi',
 			'reviews' => [],
 			'verdict' => 'Oral-B iO3S er en eltandbørste med iO-teknologi, der er lavet til en professionel børsteoplevelse morgen og aften.',
 			'why'     => <<<'HTML'
 <p>Oral-B iO3S bygger på mærkets iO-teknologi, som er Oral-Bs nyere generation af eltandbørster. Den er beskrevet som en genial eltandbørste, der giver en professionel børsteoplevelse to gange om dagen.</p>
-<p>Udtrykket er stilrent i matsort, og børsten er nem at passe ind på et moderne badeværelse. Prisen er højere end de enkle modeller, men du får en nyere serie og et lidt mere avanceret produkt.</p>
+<p>Udtrykket er stilrent, og børsten er nem at passe ind på et moderne badeværelse. Prisen er højere end de enkle modeller, men du får en nyere serie og et lidt mere avanceret produkt.</p>
 <p>Passer til dig, der vil have noget mere moderne end Vitality-serien.</p>
 HTML,
 			'good'    => [ 'Dem, der vil have iO-serien', 'Stilrent design', 'Dig, der vil have noget mere moderne' ],

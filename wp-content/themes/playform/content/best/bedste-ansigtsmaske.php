@@ -60,17 +60,17 @@ HTML,
 			'less'    => [ 'Meget tør hud, der trænger til intens fugt' ],
 		],
 		[
-			'ean'     => '5203069114045',
-			'price'   => 68,
-			'name'    => 'Korres Greek Yoghurt Deeply Hydrating Face Mask 20 ml',
+			'ean'     => '3139436023004',
+			'price'   => 62,
+			'name'    => 'Talika Bio Enzymes Mask Hydrating 1 stk.',
 			'role'    => 'Bedst til fugt',
 			'reviews' => [],
-			'verdict' => 'Fugtmaske med yoghurt og hyaluronsyre, som er lavet til at genopbygge og berolige huden.',
+			'verdict' => 'Intensiv fugtmaske i biocellulose til hud, der føles tør, stram eller dehydreret.',
 			'why'     => <<<'HTML'
-<p>Denne maske fra Korres er en engangsmaske med yoghurt og hyaluronsyre. Den er lavet til at give huden intens fugt og en blød fornemmelse.</p>
-<p>Den lille pakke er nem at tage med på rejse eller ned i toilettasken. Brug den, når huden føles tør og anspændt, f.eks. efter en kold uge eller en lang flyvetur.</p>
+<p>Talika Bio Enzymes Mask Hydrating er en engangsmaske lavet af biocellulose. Den er beregnet til at give intens fugt og lindre hud, der føles tør og stram, eller som mangler væske efter en periode med kulde, varme eller travlhed.</p>
+<p>Fordi den kommer i en enkelt pakke, er den nem at have liggende i toilettasken til rejsen eller til aftenen før en fest. Læg den på ren hud, og følg vejledningen på pakken for, hvor længe den skal sidde.</p>
 HTML,
-			'good'    => [ 'Tør hud', 'Rejse og weekend', 'Fugtboost før en fest' ],
+			'good'    => [ 'Tør og stram hud', 'Rejse og weekend', 'Fugtboost før en fest' ],
 			'less'    => [ 'Dig, der vil bruge en maske flere gange pr. pakke' ],
 		],
 		[

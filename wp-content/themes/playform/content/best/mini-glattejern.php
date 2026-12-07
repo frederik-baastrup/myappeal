@@ -3,6 +3,7 @@
  * Omskrevet fra det gamle myappeal.dk (/mini-glattejern/, 2022). Ny tekst og nye produkter.
  * Kun 3 modeller: feedsne havde 9. nov. 2026 kun tre små rejse-glattejern med EAN på lager (Beurer HS20, Skinvibe Luna Mini, Mikamax Mini).
  * 23. nov. 2026: Skinvibe Luna Mini var ikke på lager og er skiftet til HH Simonsen Midi Styler Maxx. Pocket Straightener: kun den sorte (5713052003725) er på lager, så den står først i 'eans'.
+ * 7. dec. 2026: HH Simonsen Pocket Straightener var ikke på lager i nogen variant og er skiftet til GHD Mini Hair Straightener (eneste mini-glattejern med EAN på lager).
  * 17. nov. 2026: Mikamax Mini var ikke på lager og er skiftet til HH Simonsen Pocket Straightener (to varianter i 'eans').
  * Fakta om produkterne kommer kun fra butikkernes produktdata. Vi har ikke selv afprøvet produkterne.
  */
@@ -45,26 +46,25 @@ HTML,
 			'why'     => <<<'HTML'
 <p>HH Simonsen Midi Styler Maxx ligger, som navnet antyder, mellem det helt lille lommejern og det store glattejern derhjemme. Det er kompakt nok til toilettasken, men lavet til at kunne mere end en hurtig opretning af pandehåret.</p>
 <p>Du kan bruge det til at glatte håret, og du kan bruge det til bløde bølger. Det gør det til et godt valg på en weekendtur, hvor du kun vil pakke ét apparat og alligevel gerne vil kunne skifte look til aftenen.</p>
-<p>Designet er enkelt og stilrent. Vil du have det allermindste jern, er lommejernet nedenfor et bedre bud.</p>
+<p>Designet er enkelt og stilrent. Skal du mest style pandehår og kort hår, er det smalle jern nedenfor et bedre bud.</p>
 HTML,
 			'good'    => [ 'Glat og bølget hår med samme jern', 'Weekendtasken og toilettasken' ],
-			'less'    => [ 'Dig, der vil have det allermindste jern til lommen' ],
+			'less'    => [ 'Dig, der mest skal style pandehår og meget kort hår' ],
 		],
 		[
-			'ean'     => '5713052003725',
-			'eans'    => [ '5713052003725', '5713052006733' ],
-			'price'   => 399,
-			'name'    => 'HH Simonsen Pocket Straightener',
-			'role'    => 'Bedst til den lille taske',
+			'ean'     => '5060829515890',
+			'price'   => 1274,
+			'name'    => 'GHD Mini Hair Straightener',
+			'role'    => 'Bedst til pandehår og kort hår',
 			'reviews' => [],
-			'verdict' => 'Ultralet glattejern i rejsestørrelse, der gør det nemt at lade det store jern blive hjemme.',
+			'verdict' => 'Mini-styler med tyndere plader, lavet til præcis styling af kort hår, pandehår og pageklip.',
 			'why'     => <<<'HTML'
-<p>HH Simonsen Pocket Straightener er bygget til at følge med dig. Det er et glattejern i rejsestørrelse, og det er ultralet, så det kan ligge i håndtasken, kufferten eller weekendtasken uden at fylde og veje til.</p>
-<p>Navnet siger det hele: Det er et lommejern til hurtige opfriskninger, når pandehåret har slået sig, eller spidserne skal rettes ind før middagen.</p>
-<p>Til gengæld er det ikke et jern til at glatte hele håret fra bunden. Det er en praktisk hjælp på farten, mens det store glattejern bliver derhjemme.</p>
+<p>GHD Mini Hair Straightener er den lille udgave af mærkets glattejern. Den er designet med tynde plader, så du kan komme tæt på hovedbunden og arbejde præcist i korte frisurer som pixie og page og i pandehåret.</p>
+<p>Det gør den til et godt valg, hvis du har kort hår og vil have et jern, der passer til netop den længde, eller hvis det mest er pandehåret, der skal rettes op i løbet af dagen. Den lille størrelse gør den samtidig nem at pakke med i weekendtasken.</p>
+<p>Prisen er klart den højeste i guiden, og den er ikke lavet til at glatte langt hår fra bunden.</p>
 HTML,
-			'good'    => [ 'Håndtasken og kufferten', 'Hurtige opfriskninger af pandehår og spidser' ],
-			'less'    => [ 'Glatning af hele håret hver morgen' ],
+			'good'    => [ 'Kort hår, pixie og page', 'Præcis styling af pandehåret' ],
+			'less'    => [ 'Glatning af langt hår hver morgen', 'Det lille budget' ],
 		],
 	],
 	'guide'    => <<<'HTML'

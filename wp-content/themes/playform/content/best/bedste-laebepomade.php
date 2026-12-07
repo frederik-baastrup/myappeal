@@ -33,19 +33,19 @@ HTML,
 			'less'    => [ 'Dig, der vil have høj solbeskyttelse eller en luksuriøs oplevelse' ],
 		],
 		[
-			'ean'     => '0792850012219',
-			'price'   => 22,
-			'name'    => 'Burt\'s Bees Ultra Conditioning Lip Balm 4,25 g',
+			'ean'     => '4001638501989',
+			'price'   => 55,
+			'name'    => 'Weleda Skin Food Lip Balm 8 ml',
 			'role'    => 'Mest plejende',
 			'reviews' => [],
-			'verdict' => 'Intenst plejende læbepomade med kokum- og sheasmør, baseret på naturlige ingredienser.',
+			'verdict' => 'Intenst plejende læbepomade fra Skin Food-serien til tørre og ømme læber, med naturlige ingredienser.',
 			'why'     => <<<'HTML'
-<p>Burt's Bees Ultra Conditioning er til dig, der vil have mere pleje i hver stryg. Formlen er baseret på kokum- og sheasmør, og pomaden er beskrevet som intenst plejende med langvarig fugt til tørre læber.</p>
-<p>Ingredienslisten er baseret på naturlige ingredienser, og det kan være en fordel, hvis du gerne vil holde dig til produkter med et enkelt udtryk. Konsistensen er rig, så et tyndt lag rækker langt.</p>
+<p>Weleda Skin Food Lip Balm hører til mærkets Skin Food-serie og er lavet til at pleje tørre og ømme læber intensivt. Den nærer og beroliger, og formlen bygger på naturlige ingredienser, så den er et godt bud, hvis du foretrækker produkter i den ende.</p>
+<p>Duften er mild med noter af appelsin, lavendel og citrus. Der er 8 ml i pakken, og et tyndt lag rækker, når du smører den på før sengetid eller inden du går ud i kulden.</p>
 <p>Den passer godt til natten og til de kolde dage, hvor læberne gerne må have noget ekstra.</p>
 HTML,
-			'good'    => [ 'Rig pleje til tørre læber', 'Natbordet og vinterdage', 'Dig, der foretrækker naturbaserede ingredienser' ],
-			'less'    => [ 'Dig, der vil have en meget let og tynd pomade' ],
+			'good'    => [ 'Rig pleje til tørre og ømme læber', 'Natbordet og vinterdage', 'Dig, der foretrækker naturlige ingredienser' ],
+			'less'    => [ 'Dig, der vil have en pomade uden duft' ],
 		],
 		[
 			'ean'     => '0083078611149',

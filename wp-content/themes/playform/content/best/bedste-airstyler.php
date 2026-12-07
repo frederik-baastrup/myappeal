@@ -10,7 +10,7 @@ return [
 	'date'     => '2026-11-25 10:00:00',
 	'keyword'  => 'airstyler',
 	'title'    => 'Bedste airstyler: Vores bud på de 5 bedste airstylere',
-	'excerpt'  => 'Tør og form håret i ét greb. Her er vores bud på den bedste airstyler fra de butikker, vi samarbejder med: fra kort hår og luftkrøllejern til roterende børste.',
+	'excerpt'  => 'Tør og form håret i ét greb. Her er vores bud på den bedste airstyler fra de butikker, vi samarbejder med: fra kort hår og luftkrøllejern til modeller til langt hår.',
 	'more_cat' => '',
 	'intro'    => <<<'HTML'
 <p>En airstyler samler føntørrer og rundbørste i ét redskab. Varm luft blæses gennem en børste eller et krøllehoved, så du tørrer og former håret samtidig. Det sparer tid om morgenen og giver et blødt, løftet look uden at holde en børste i den ene hånd og en føn i den anden.</p>
@@ -18,17 +18,17 @@ return [
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '5038061142235',
-			'price'   => 479,
-			'name'    => 'Remington Blow Dry & Style Rotating Airstyler 1000W',
+			'ean'     => '5038061142297',
+			'price'   => 398,
+			'name'    => 'Remington Airstyler AS7500 Mid/Long Hair 1000W',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
-			'verdict' => 'Roterende airstyler i 1000 W, der tørrer og styler i ét.',
+			'verdict' => 'Airstyler i 1000 W med udskifteligt tilbehør, lavet til mellemlangt og langt hår.',
 			'why'     => <<<'HTML'
-<p>Remington Rotating er en airstyler med roterende børste. Du fører den gennem håret, og børsten drejer med, så du kan lave bløde bølger og volumen, mens håret tørrer. Effekten er 1000 W, og den fungerer både som hårtørrer og styler.</p>
-<p>Den er et godt udgangspunkt, hvis du ønsker en airstyler, der kan mere end at tørre, uden at du skal bruge tid på at lære en avanceret teknik.</p>
+<p>Remington AS7500 er en airstyler til dig med mellemlangt eller langt hår. Den tørrer og former håret på samme tid, og effekten er 1000 W. Tilbehøret kan skiftes, så du kan vælge mellem at give håret volumen og fylde eller at forme det i løse krøller.</p>
+<p>Det gør den til et alsidigt valg, hvis du vil have ét redskab til flere looks og ikke har lyst til at bruge lang tid på at lære en avanceret teknik. Arbejd i sektioner, så når varmen ud til alle lokker.</p>
 HTML,
-			'good'    => [ 'Volumen og bløde bølger', 'Tørrer og styler i ét', 'Dig, der vil have en alsidig airstyler' ],
+			'good'    => [ 'Mellemlangt og langt hår', 'Volumen og løse krøller', 'Dig, der vil have en alsidig airstyler' ],
 			'less'    => [ 'Dig, der kun vil tørre håret hurtigt' ],
 		],
 		[
