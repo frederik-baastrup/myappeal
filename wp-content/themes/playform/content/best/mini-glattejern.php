@@ -23,7 +23,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '4211125593315',
-			'price'   => 444,
+			'price'   => 480,
 			'name'    => 'Beurer HS20',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
@@ -55,7 +55,7 @@ HTML,
 			'ean'     => '5060829515890',
 			'price'   => 1274,
 			'name'    => 'GHD Mini Hair Straightener',
-			'role'    => 'Bedst til pandehår og kort hår',
+			'role'    => 'Dyrere specialjern til kort hår',
 			'reviews' => [],
 			'verdict' => 'Mini-styler med tyndere plader, lavet til præcis styling af kort hår, pandehår og pageklip.',
 			'why'     => <<<'HTML'

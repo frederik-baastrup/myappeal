@@ -50,7 +50,7 @@ HTML,
 		],
 		[
 			'ean'     => '0800897834661',
-			'price'   => 97,
+			'price'   => 130,
 			'name'    => 'NYX Professional Makeup High Definition Finishing Powder',
 			'role'    => 'Til en glat finish',
 			'reviews' => [],

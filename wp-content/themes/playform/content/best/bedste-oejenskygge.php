@@ -83,7 +83,7 @@ HTML,
 		],
 		[
 			'ean'     => '0602989879716',
-			'price'   => 220,
+			'price'   => 275,
 			'name'    => 'RUDE Cosmetics Twinkle In Her Eyeshadows 35 Eyeshadow Palette',
 			'role'    => 'Til kreative looks',
 			'reviews' => [],

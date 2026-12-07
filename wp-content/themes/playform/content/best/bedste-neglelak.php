@@ -19,7 +19,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '30095083',
-			'price'   => 76,
+			'price'   => 99,
 			'name'    => 'Essie Ballet Slippers 6 – 13,5 ml',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
@@ -33,7 +33,7 @@ HTML,
 		],
 		[
 			'ean'     => '0639370098920',
-			'price'   => 100,
+			'price'   => 125,
 			'name'    => 'CND Vinylux Weekly Polish Married To Mauve – 15 ml',
 			'role'    => 'Holder længst',
 			'reviews' => [],

@@ -47,7 +47,7 @@ HTML,
 		],
 		[
 			'ean'     => '0817513018824',
-			'price'   => 71,
+			'price'   => 89,
 			'name'    => 'Cantu Detangle Easy Glide Brush',
 			'role'    => 'Til krøllet hår',
 			'reviews' => [],

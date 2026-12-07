@@ -76,7 +76,7 @@ HTML,
 		],
 		[
 			'ean'     => '3264680023323',
-			'price'   => 382,
+			'price'   => 459,
 			'name'    => 'NUXE Super Serum',
 			'role'    => 'Luksusvalget',
 			'reviews' => [],

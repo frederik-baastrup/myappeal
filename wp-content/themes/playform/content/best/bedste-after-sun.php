@@ -47,7 +47,7 @@ HTML,
 		],
 		[
 			'ean'     => '3600542624718',
-			'price'   => 71,
+			'price'   => 75,
 			'name'    => 'Garnier Ambre Solaire After Sun 24h Hydrating Face & Body Lotion – 175 ml',
 			'role'    => 'Til både ansigt og krop',
 			'reviews' => [],

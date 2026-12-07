@@ -49,7 +49,7 @@ HTML,
 		],
 		[
 			'ean'     => '8720689043526',
-			'price'   => 379,
+			'price'   => 328,
 			'name'    => 'Philips Sonicare 3100 Elektrisk Tandbørste Hvid',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],

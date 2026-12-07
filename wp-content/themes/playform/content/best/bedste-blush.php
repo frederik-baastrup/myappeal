@@ -19,7 +19,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '0800897271176',
-			'price'   => 74,
+			'price'   => 100,
 			'name'    => 'NYX Professional Makeup Fat Cheeks Blush Papaya Plump',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
@@ -49,7 +49,7 @@ HTML,
 		],
 		[
 			'ean'     => '3614228943680',
-			'price'   => 79,
+			'price'   => 99,
 			'name'    => 'Max Factor Creme Puff Blush Cheeky Coral',
 			'role'    => 'Klassikeren',
 			'reviews' => [],

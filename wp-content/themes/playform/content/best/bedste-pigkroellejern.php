@@ -22,7 +22,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '3030050153620',
-			'price'   => 234,
+			'price'   => 329,
 			'name'    => 'BaByliss Tight Curls 10 mm',
 			'role'    => 'Mindste krøller',
 			'reviews' => [],
@@ -37,7 +37,7 @@ HTML,
 		],
 		[
 			'ean'     => '4008496975716',
-			'price'   => 136,
+			'price'   => 199,
 			'name'    => 'Remington Pro Spiral Curl CI5519',
 			'role'    => 'Bedst til budgettet',
 			'reviews' => [],

@@ -20,7 +20,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '4211125605551',
-			'price'   => 699,
+			'price'   => 559,
 			'name'    => 'Beurer FC 95 Pureo Deep Cleansing Ansigtsbørste',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
@@ -62,7 +62,7 @@ HTML,
 		],
 		[
 			'ean'     => '4211125107284',
-			'price'   => 849,
+			'price'   => 679,
 			'name'    => 'Beurer Ansigtsbørste FC 97',
 			'role'    => 'Mest avancerede',
 			'reviews' => [],

@@ -19,7 +19,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '5038061142297',
-			'price'   => 398,
+			'price'   => 399,
 			'name'    => 'Remington Airstyler AS7500 Mid/Long Hair 1000W',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],

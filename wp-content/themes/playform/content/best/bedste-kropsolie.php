@@ -18,7 +18,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '5701058009872',
-			'price'   => 79,
+			'price'   => 84,
 			'name'    => 'Urtekram Purple Lavender Body Oil 100 ml',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
@@ -32,7 +32,7 @@ HTML,
 		],
 		[
 			'ean'     => '5707722000923',
-			'price'   => 57,
+			'price'   => 86,
 			'name'    => 'Naturfarm Kropsolie Rabarber 100 ml',
 			'role'    => 'Billigst',
 			'reviews' => [],

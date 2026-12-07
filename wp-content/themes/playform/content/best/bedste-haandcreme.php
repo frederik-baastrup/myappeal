@@ -74,7 +74,7 @@ HTML,
 		],
 		[
 			'ean'     => '5712350506761',
-			'price'   => 264,
+			'price'   => 215,
 			'name'    => 'Ecooking Soft Hands & Feet Hydrating Hand & Foot Cream Set',
 			'role'    => 'Gavesættet',
 			'reviews' => [],

@@ -80,7 +80,7 @@ HTML,
 		],
 		[
 			'ean'     => '3264680050190',
-			'price'   => 225,
+			'price'   => 240,
 			'name'    => 'Nuxe Prodigieux La Poudre Eclat Bronzing',
 			'role'    => 'Til ansigt og krop',
 			'reviews' => [],
