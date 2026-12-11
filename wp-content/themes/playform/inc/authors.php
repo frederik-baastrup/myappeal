@@ -12,7 +12,7 @@ defined( 'ABSPATH' ) || exit;
 function playform_author_defaults(): array {
 	return [
 		'role' => 'Stifter og redaktør',
-		'bio'  => sprintf( '%s drives af Frederik Baastrup, der samler %s fra de butikker, siden samarbejder med, og skriver købsguides, så du kan holde produkter, priser og tilbud op mod hinanden, inden du køber.', playform_site( 'name' ), playform_site( 'niche' ) ),
+		'bio'  => sprintf( '%s drives af Frederik Jensen, der samler %s fra de butikker, siden samarbejder med, og skriver købsguides, så du kan holde produkter, priser og tilbud op mod hinanden, inden du køber.', playform_site( 'name' ), playform_site( 'niche' ) ),
 	];
 }
 
@@ -31,7 +31,7 @@ function playform_fix_author_name(): void {
 			continue;
 		}
 		$first = get_user_meta( $u->ID, 'first_name', true ) ?: 'Frederik';
-		$last  = get_user_meta( $u->ID, 'last_name', true ) ?: 'Baastrup';
+		$last  = get_user_meta( $u->ID, 'last_name', true ) ?: 'Jensen';
 		update_user_meta( $u->ID, 'first_name', $first );
 		update_user_meta( $u->ID, 'last_name', $last );
 		update_user_meta( $u->ID, 'nickname', "$first $last" );
@@ -193,13 +193,13 @@ function playform_author_profile(): void {
 	if ( (int) get_option( 'playform_author_profile' ) >= 2 || '' === playform_site( 'niche' ) ) { // uden importpluginnet kender vi hverken navn eller niche
 		return;
 	}
-	$old = [ sprintf( 'Frederik Baastrup står bag %s. Han samler %s fra de butikker, vi samarbejder med, ét sted og skriver købsguiderne, så du kan sammenligne priser, specifikationer og tilbud, før du køber.', playform_site( 'name' ), playform_site( 'niche' ) ), sprintf( 'Frederik Baastrup er stifter og redaktør af %1$s. Til daglig driver han Mondae, hvor han arbejder med webdesign og digitale løsninger. Med %1$s samler han %2$s fra de butikker, vi samarbejder med, ét sted og skriver købsguides, der gør det nemt at sammenligne priser, specifikationer og tilbud – med åbenhed om, hvordan produkterne er valgt, og hvordan siden tjener penge.', playform_site( 'name' ), playform_site( 'niche' ) ) ];
-	$users = get_users( [ 'search' => 'Frederik Baastrup', 'search_columns' => [ 'display_name' ], 'number' => 1 ] )
+	$old = [ sprintf( 'Frederik Jensen står bag %s. Han samler %s fra de butikker, vi samarbejder med, ét sted og skriver købsguiderne, så du kan sammenligne priser, specifikationer og tilbud, før du køber.', playform_site( 'name' ), playform_site( 'niche' ) ), sprintf( 'Frederik Jensen er stifter og redaktør af %1$s. Til daglig driver han Mondae, hvor han arbejder med webdesign og digitale løsninger. Med %1$s samler han %2$s fra de butikker, vi samarbejder med, ét sted og skriver købsguides, der gør det nemt at sammenligne priser, specifikationer og tilbud – med åbenhed om, hvordan produkterne er valgt, og hvordan siden tjener penge.', playform_site( 'name' ), playform_site( 'niche' ) ) ];
+	$users = get_users( [ 'search' => 'Frederik Jensen', 'search_columns' => [ 'display_name' ], 'number' => 1 ] )
 		?: get_users( [ 'role' => 'administrator', 'number' => 1 ] );
 	foreach ( $users as $u ) {
 		$bio = trim( (string) get_user_meta( $u->ID, 'description', true ) );
 		if ( '' === $bio || playform_author_defaults()['bio'] === $bio || in_array( $bio, $old, true ) ) {
-			update_user_meta( $u->ID, 'description', sprintf( 'Frederik Baastrup har grundlagt %1$s og er redaktør på siden. På %1$s samler han %2$s fra de butikker, siden samarbejder med, og skriver købsguides, der gør det lettere at vælge hudpleje, hårstylere og plejeprodukter ud fra pris, produktdata og tilbud. Han lægger åbent frem, hvordan produkterne er valgt, og hvordan siden tjener penge.', playform_site( 'name' ), playform_site( 'niche' ) ) );
+			update_user_meta( $u->ID, 'description', sprintf( 'Frederik Jensen har grundlagt %1$s og er redaktør på siden. På %1$s samler han %2$s fra de butikker, siden samarbejder med, og skriver købsguides, der gør det lettere at vælge hudpleje, hårstylere og plejeprodukter ud fra pris, produktdata og tilbud. Han lægger åbent frem, hvordan produkterne er valgt, og hvordan siden tjener penge.', playform_site( 'name' ), playform_site( 'niche' ) ) );
 		}
 		if ( '' === (string) get_user_meta( $u->ID, 'pf_photo', true ) ) {
 			update_user_meta( $u->ID, 'pf_photo', playform_asset( 'authors/frederik-baastrup-2.jpg' ) );
@@ -218,8 +218,8 @@ add_action(
 		if ( (int) get_option( 'playform_author_profile' ) !== 2 || '' === playform_site( 'niche' ) ) {
 			return;
 		}
-		$v2  = sprintf( 'Frederik Baastrup har grundlagt %1$s og er redaktør på siden. På %1$s samler han %2$s fra de butikker, siden samarbejder med, og skriver købsguides, der gør det lettere at vælge hudpleje, hårstylere og plejeprodukter ud fra pris, produktdata og tilbud. Han lægger åbent frem, hvordan produkterne er valgt, og hvordan siden tjener penge.', playform_site( 'name' ), playform_site( 'niche' ) );
-		$new = sprintf( 'Frederik Baastrup har grundlagt %1$s og er redaktør på siden. Han samler %2$s fra de butikker, siden samarbejder med, i købsguides, der gør det lettere at vælge hudpleje, hårstylere og plejeprodukter ud fra produktdata og priser hos flere butikker. Produkterne er ikke afprøvet af redaktionen – og han lægger åbent frem, hvordan de er valgt, og hvordan siden tjener penge.', playform_site( 'name' ), playform_site( 'niche' ) );
+		$v2  = sprintf( 'Frederik Jensen har grundlagt %1$s og er redaktør på siden. På %1$s samler han %2$s fra de butikker, siden samarbejder med, og skriver købsguides, der gør det lettere at vælge hudpleje, hårstylere og plejeprodukter ud fra pris, produktdata og tilbud. Han lægger åbent frem, hvordan produkterne er valgt, og hvordan siden tjener penge.', playform_site( 'name' ), playform_site( 'niche' ) );
+		$new = sprintf( 'Frederik Jensen har grundlagt %1$s og er redaktør på siden. Han samler %2$s fra de butikker, siden samarbejder med, i købsguides, der gør det lettere at vælge hudpleje, hårstylere og plejeprodukter ud fra produktdata og priser hos flere butikker. Produkterne er ikke afprøvet af redaktionen – og han lægger åbent frem, hvordan de er valgt, og hvordan siden tjener penge.', playform_site( 'name' ), playform_site( 'niche' ) );
 		foreach ( get_users( [ 'meta_key' => 'description', 'meta_value' => $v2, 'number' => 5 ] ) as $u ) { // phpcs:ignore
 			update_user_meta( $u->ID, 'description', $new );
 		}
@@ -255,4 +255,48 @@ add_action(
 			sg_cachepress_purge_cache(); // billedet står på alle artikler og guides
 		}
 	}
+);
+
+/**
+ * Navneskift (11. dec. 2026, ejerens ønske): Frederik Baastrup → Frederik Jensen på alle sider. Retter brugerens
+ * navn, kaldenavn, adresse (/forfatter/frederik-jensen/) og bio én gang. Den gamle forfatteradresse sendes videre med 301.
+ */
+add_action(
+	'init',
+	static function (): void {
+		if ( get_option( 'playform_author_rename_v1' ) ) {
+			return;
+		}
+		foreach ( get_users() as $u ) {
+			if ( ! str_contains( $u->display_name . ' ' . get_user_meta( $u->ID, 'last_name', true ), 'Baastrup' ) ) {
+				continue;
+			}
+			update_user_meta( $u->ID, 'last_name', 'Jensen' );
+			update_user_meta( $u->ID, 'nickname', str_replace( 'Baastrup', 'Jensen', (string) get_user_meta( $u->ID, 'nickname', true ) ) );
+			$bio = (string) get_user_meta( $u->ID, 'description', true );
+			if ( str_contains( $bio, 'Baastrup' ) ) {
+				update_user_meta( $u->ID, 'description', str_replace( 'Baastrup', 'Jensen', $bio ) );
+			}
+			wp_update_user(
+				[
+					'ID'            => $u->ID,
+					'display_name'  => str_replace( 'Baastrup', 'Jensen', $u->display_name ),
+					'user_nicename' => str_replace( 'baastrup', 'jensen', $u->user_nicename ),
+				]
+			);
+		}
+		update_option( 'playform_author_rename_v1', 1, false );
+	},
+	20
+);
+add_action(
+	'template_redirect',
+	static function (): void {
+		$uri = (string) ( $_SERVER['REQUEST_URI'] ?? '' );
+		if ( str_contains( $uri, '/frederik-baastrup' ) && ! str_contains( $uri, '/wp-content/' ) ) {
+			wp_safe_redirect( home_url( str_replace( '/frederik-baastrup', '/frederik-jensen', $uri ) ), 301 );
+			exit;
+		}
+	},
+	1
 );

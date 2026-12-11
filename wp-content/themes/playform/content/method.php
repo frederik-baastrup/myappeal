@@ -33,7 +33,7 @@ return [
 <p>Hvor stor provisionen er, hvilken butik der har varen, og om nogen vil betale for omtale, påvirker ikke, hvad der kommer med. Ingen kan købe sig ind i vores guides. Se, <a href="/saadan-tjener-vi-penge/">hvordan vi tjener penge</a>.</p>
 
 <h2>Vores brug af AI</h2>
-<p>Guides og produkttekster laves med hjælp fra AI. Den læser butikkernes produktdata, leder efter anmeldelser af den konkrete model og skriver et første udkast. Den må ikke digte egenskaber, og før en tekst går live, tjekkes det automatisk, at alle tal står i butikkens data. Frederik Baastrup er ansvarlig redaktør – skriv endelig, hvis du finder en fejl.</p>
+<p>Guides og produkttekster laves med hjælp fra AI. Den læser butikkernes produktdata, leder efter anmeldelser af den konkrete model og skriver et første udkast. Den må ikke digte egenskaber, og før en tekst går live, tjekkes det automatisk, at alle tal står i butikkens data. Frederik Jensen er ansvarlig redaktør – skriv endelig, hvis du finder en fejl.</p>
 
 <h2>Det kan vi ikke vurdere</h2>
 <p>Hvordan en creme føles på netop din hud, om en duft holder hele dagen, og hvordan en hårtørrer klarer sig efter et års daglig brug – det kræver, at man har haft produktet i hænderne. Læs gerne andres erfaringer, og tjek ingredienslisten, den endelige pris og leveringstiden hos butikken. Har du sensitiv hud eller allergi, så spørg din læge eller apoteket til råds.</p>
