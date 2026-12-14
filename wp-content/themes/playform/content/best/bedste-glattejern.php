@@ -1,6 +1,7 @@
 <?php
 /**
  * Ny guide: bedste glattejern. Artikelfoto: Pexels 35267456.
+ * 14. dec. 2026: Remington Ceramic Straight S3500 var ikke på lager og er skiftet til STUHR Professional Straightener; Revlon Smoothstay (Bedst samlet) står nu først.
  * 30. nov. 2026: BaByliss Salon Straight 235 ST391E var ikke på lager og er skiftet til BaByliss Bronze Shimmer 235 ST598E.
  * Fakta om produkterne kommer kun fra produktdata (feed 24. nov. 2026). Vi har ikke selv afprøvet produkterne.
  */
@@ -19,21 +20,6 @@ return [
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '4008496716890',
-			'price'   => 175,
-			'name'    => 'Remington Ceramic Straight S3500 Glattejern',
-			'role'    => 'Bedst til prisen',
-			'reviews' => [],
-			'verdict' => 'Prisvenligt keramisk glattejern fra Remington, der er håndterligt nok til at tage med på rejsen.',
-			'why'     => <<<'HTML'
-<p>Remington Ceramic Straight S3500 er et enkelt og billigt glattejern til dig, der vil glatte håret derhjemme uden at bruge mange penge. Det er lavet til at give glat og glansfuldt hår hurtigt.</p>
-<p>Størrelsen er så passende, at du kan pakke det i kufferten og tage det med på ferie eller weekend.</p>
-<p>Er det første gang, du køber glattejern, eller bruger du det kun af og til, er det et sted, du kan starte uden at gå på kompromis med det grundlæggende.</p>
-HTML,
-			'good'    => [ 'Dig, der vil have et billigt glattejern', 'Rejse og weekend', 'Til af og til' ],
-			'less'    => [ 'Dig, der bruger glattejern hver dag og vil have mange funktioner' ],
-		],
-		[
 			'ean'     => '0761318022114',
 			'price'   => 297,
 			'name'    => 'Revlon Glattejern Smoothstay',
@@ -47,6 +33,21 @@ HTML,
 HTML,
 			'good'    => [ 'Hverdagsbrug', 'Krusfrit og glat hår', 'Dig, der vil have pænt hår uden højeste pris' ],
 			'less'    => [ 'Dig, der vil have professionelt salonudstyr' ],
+		],
+		[
+			'ean'     => '5709690128753',
+			'price'   => 238,
+			'name'    => 'STUHR Professional Straightener',
+			'role'    => 'Bedst til prisen',
+			'reviews' => [],
+			'verdict' => 'Prisvenligt glattejern fra STUHR, der glider blødt gennem håret og giver en glansfuld finish.',
+			'why'     => <<<'HTML'
+<p>STUHR Professional Straightener er det billigste jern i vores udvalg. Det er lavet til at give håret en glat og glansfuld finish uden det store besvær, og jernet glider blødt gennem lokkerne, så du ikke skal hive i håret undervejs.</p>
+<p>Er det første gang, du køber glattejern, eller bruger du det kun af og til, er det et fornuftigt sted at starte, før du eventuelt bruger flere penge på et jern med flere funktioner.</p>
+<p>Brug varmebeskyttelse, og glat kun tørt hår, så skåner du længderne.</p>
+HTML,
+			'good'    => [ 'Dig, der vil have et billigt glattejern', 'Glat og glansfuldt hår', 'Til af og til' ],
+			'less'    => [ 'Dig, der bruger glattejern hver dag og vil have mange funktioner' ],
 		],
 		[
 			'ean'     => '4211125591120',

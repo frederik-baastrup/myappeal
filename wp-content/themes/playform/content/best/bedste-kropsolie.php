@@ -31,18 +31,18 @@ HTML,
 			'less'    => [ 'Dig, der leder efter en parfumefri olie' ],
 		],
 		[
-			'ean'     => '5707722000923',
-			'price'   => 86,
-			'name'    => 'Naturfarm Kropsolie Rabarber 100 ml',
+			'ean'     => '5709954038071',
+			'price'   => 66,
+			'name'    => 'Derma Eco Body Oil 150 ml',
 			'role'    => 'Billigst',
 			'reviews' => [],
-			'verdict' => 'Vegansk kropsolie med rabarber i 100 ml til en lav pris.',
+			'verdict' => 'Svanemærket og vegansk kropsolie uden parfume og farvestoffer, med økologisk jojoba-, mandel- og abrikoskerneolie.',
 			'why'     => <<<'HTML'
-<p>Naturfarm Kropsolie Rabarber er beskrevet som en vegansk kropsolie, og den er den billigste i vores udvalg. Rabarber er lidt mere utraditionelt end de klassiske lavendel- og citrusolier, så den er sjov at prøve, hvis du vil have noget lidt andet.</p>
-<p>Flasken indeholder 100 ml, som er rigeligt til at lære, hvordan du bedst bruger kropsolie, før du eventuelt investerer i en dyrere version. Det er også en nem gave at putte i en pakke.</p>
+<p>Derma Eco Body Oil er den billigste olie i vores udvalg, og alligevel får du hele 150 ml i flasken. Olien er blødgørende og bygget op om økologisk jojobaolie, mandelolie og abrikoskerneolie, og den er vegansk og Svanemærket.</p>
+<p>Den er fri for parfume og farvestoffer, så den er et oplagt valg, hvis du ikke bryder dig om duft i dine plejeprodukter, eller hvis du vil prøve kropsolie uden at bruge mange penge. Massér en lille mængde ind på fugtig hud efter badet.</p>
 HTML,
-			'good'    => [ 'Dig, der vil prøve kropsolie billigt', 'Veganske produkter', 'Gaveidé i lille størrelse' ],
-			'less'    => [ 'Dig, der leder efter en klassisk duft' ],
+			'good'    => [ 'Dig, der vil prøve kropsolie billigt', 'Dig, der foretrækker produkter uden parfume', 'Veganske produkter' ],
+			'less'    => [ 'Dig, der gerne vil have en olie med duft' ],
 		],
 		[
 			'ean'     => '3574661646992',

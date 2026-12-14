@@ -60,32 +60,32 @@ HTML,
 			'less'    => [ 'Dig, der vil have en lille størrelse til tasken' ],
 		],
 		[
-			'ean'     => '0615908428858',
-			'price'   => 100,
-			'name'    => 'TiGi Bed Head Foxy Curls Contour Cream 200 ml',
-			'role'    => 'Til krøller og bølger',
+			'ean'     => '0615908434071',
+			'price'   => 93,
+			'name'    => 'Bed Head Curls Rock Amplifier Cream 100 ml',
+			'role'    => 'Med UV- og varmebeskyttelse',
 			'reviews' => [],
-			'verdict' => 'Krølleforstærkende creme, der definerer, former og styrer naturlige krøller og bølger og reducerer krus.',
+			'verdict' => 'Krølledefinerende creme, der markerer og adskiller krøllerne med let hold og beskytter mod både UV og varme.',
 			'why'     => <<<'HTML'
-<p>TiGi Bed Head Foxy Curls Contour Cream er en krølleforstærkende creme, der definerer, former og styrer naturlige krøller og bølger. Den fremhæver krøllestrukturen og reducerer krus, så du får en mere ensartet krøllefacon.</p>
-<p>Tuben på 200 ml er stor nok til længere tids brug, og mærket Bed Head er kendt for sine stylingprodukter. Den passer til dig, der både har bølger og krøller og vil have ét produkt, der kan give begge dele struktur.</p>
+<p>Bed Head Curls Rock Amplifier Cream er lavet til at fremhæve krøllerne og få dem til at stå adskilt, så de ikke klumper sammen. Cremen giver et let hold, forstærker hårets naturlige tekstur og indeholder plejende olier. Den beskytter desuden mod UV og varme og hjælper med at holde fugt og krus væk.</p>
+<p>Tuben er på 100 ml, så den er mindre end flere af de andre, men en let creme skal heller ikke bruges i store mængder. Den passer til dig, der vil have tydelige, adskilte krøller og ofte er udenfor eller tørrer håret med diffuser.</p>
 HTML,
-			'good'    => [ 'Naturlige bølger og krøller', 'Dem, der vil reducere krus', 'Stylingfokuserede produkter' ],
-			'less'    => [ 'Dig, der leder efter en meget billig creme' ],
+			'good'    => [ 'Adskilte og markerede krøller', 'Let hold', 'Styling med varme eller ophold i solen' ],
+			'less'    => [ 'Dig, der vil have en stor krukke til meget hår' ],
 		],
 		[
-			'ean'     => '7391681038653',
-			'price'   => 161,
-			'name'    => 'Maria Nila Curlicue Cream 100 ml',
+			'ean'     => '4044897070018',
+			'price'   => 186,
+			'name'    => 'KMS CurlUp Control Creme 150 ml',
 			'role'    => 'Premium-valget',
 			'reviews' => [],
-			'verdict' => 'Plejende krøllecreme, der definerer og forstærker krøller med fleksibelt hold og 100 % vegansk formel.',
+			'verdict' => 'Anti-frizz krøllecreme, der former og samler krøllerne, giver fugt og let hold og er Curly Girl-godkendt.',
 			'why'     => <<<'HTML'
-<p>Maria Nila Curlicue Cream er en plejende krøllecreme, der er fugtgivende og fugtbevarende og definerer og forstærker krøllerne. Den giver fleksibelt hold (holdfaktor 3/5), og formlen er 100 % vegansk.</p>
-<p>Tuben på 100 ml er lille og nem at have med, men prisen pr. ml er højere end hos de andre. Til gengæld får du et kendt hårplejemærke og en creme, der er lavet til krøllet og bølget hår.</p>
+<p>KMS CurlUp Control Creme er en krøllecreme, der former og samler krøllerne og tæmmer krus. Den tilfører fugt og pleje, giver et let og naturligt hold og indeholder naturlige ingredienser. Cremen er lavet til både naturkrøllet og permanentet hår.</p>
+<p>Den er Curly Girl-godkendt, og det er et plus, hvis du følger den metode og gerne vil have et produkt, der passer ind i rutinen. Prisen ligger i den høje ende af guiden, til gengæld rækker tuben på 150 ml til mange stylinger, når du doserer fornuftigt.</p>
 HTML,
-			'good'    => [ 'Dem, der vil have vegansk hårpleje', 'Fleksibelt hold og fugt', 'Til krøllet og bølget hår' ],
-			'less'    => [ 'Dig, der bruger meget produkt ad gangen' ],
+			'good'    => [ 'Dig, der følger Curly Girl-metoden', 'Naturkrøllet og permanentet hår', 'Krus, der skal tæmmes' ],
+			'less'    => [ 'Dig, der vil holde budgettet lavt' ],
 		],
 	],
 	'guide'    => <<<'HTML'
@@ -109,12 +109,12 @@ HTML,
 		[ 'Hvad er en curl cream?', 'En curl cream er et stylingprodukt til krøllet og bølget hår, der tilfører fugt og definition. Den hjælper krøllerne med at holde formen og reducerer krus.' ],
 		[ 'Hvordan bruger jeg curl cream?', 'Fordel cremen i nyvasket, fugtigt hår fra midten og ned mod spidserne, og klem krøllerne opad. Lad håret lufttørre eller brug en diffuser.' ],
 		[ 'Hvor meget curl cream skal jeg bruge?', 'Start med en lille mængde, for eksempel en mønt, og tilføj mere efter behov. For meget creme kan gøre håret tungt og slidt.' ],
-		[ 'Hvilken curl cream er bedst til bølget hår?', 'En let creme eller lotion passer ofte bedst til bølger. TiGi Bed Head Foxy Curls Contour Cream er beskrevet til både naturlige krøller og bølger.' ],
+		[ 'Hvilken curl cream er bedst til bølget hår?', 'En let creme eller lotion passer ofte bedst til bølger, fordi en tung creme kan trække bølgerne lige. Vælg en creme med let hold, og brug kun en lille mængde.' ],
 		[ 'Kan jeg bruge curl cream på tørt hår?', 'Ja, nogle kan bruges til at friske krøller op, men de fleste virker bedst i fugtigt hår. Brug en lille mængde, og følg anvisningen på tuben.' ],
-		[ 'Hvordan undgår jeg krus med curl cream?', 'Brug cremen i fugtigt hår, og rør ikke ved krøllerne, mens de tørrer. IdHAIR Creative Curl Cream og TiGi Foxy Curls Contour Cream er blandt de cremer, der er beskrevet som krus-reducerende.' ],
+		[ 'Hvordan undgår jeg krus med curl cream?', 'Brug cremen i fugtigt hår, og rør ikke ved krøllerne, mens de tørrer. Bed Head Curls Rock Amplifier Cream og KMS CurlUp Control Creme er blandt de cremer, der er lavet til at holde krus nede.' ],
 		[ 'Kan jeg bruge curl cream før varmestyling?', 'Nogle kan. IdHAIR Creative Curl Cream og Umberto Giannini Creme de Curl Control Cream er beskrevet som varmebeskyttende, men læs altid anvisningen.' ],
 		[ 'Hvad er forskellen på curl cream og curl gel?', 'En curl cream giver fugt og blødt hold, mens en gel giver stærkere hold og mere definition. Mange kombinerer de to for at få både blødhed og form.' ],
-		[ 'Er der veganske curl creams?', 'Ja, både Umberto Giannini Creme de Curl Control Cream og Maria Nila Curlicue Cream er beskrevet som veganske.' ],
+		[ 'Er der veganske curl creams?', 'Ja. Umberto Giannini Creme de Curl Control Cream har en vegansk formel. Ser du efter veganske produkter, så tjek altid beskrivelsen, før du køber.' ],
 		[ 'Hvor ofte skal jeg bruge curl cream?', 'De fleste bruger den hver gang, de styler krøllerne, typisk efter hårvask. Brug små mængder, så der ikke bygger sig produkt op i håret.' ],
 	],
 ];

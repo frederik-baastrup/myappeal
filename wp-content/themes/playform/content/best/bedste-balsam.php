@@ -33,18 +33,18 @@ HTML,
 			'less'    => [ 'Fint hår, der hurtigt bliver fladt' ],
 		],
 		[
-			'ean'     => '3600523583843',
-			'price'   => 51,
-			'name'    => 'L\'Oréal Paris Elvital Dream Length Balsam 200 ml',
+			'ean'     => '7332531118286',
+			'price'   => 24,
+			'name'    => 'Schwarzkopf Gliss Supreme Length Balsam 200 ml',
 			'role'    => 'Bedst til langt hår',
 			'reviews' => [],
-			'verdict' => 'Super detangler, der hjælper med at forebygge filtre, så langt hår ikke knækker så let.',
+			'verdict' => 'Balsam lavet til langt hår, der let bliver tørt eller slidt, med et biotinkompleks i formlen.',
 			'why'     => <<<'HTML'
-<p>Langt hår har brug for balsam, der gør gennemredning nem. Elvital Dream Length fungerer som en super detangler og hjælper med at forebygge filtre, så håret ikke knækker, og du kan gro det langt.</p>
-<p>Det er især rart i spidserne, som er de ældste og mest slidte dele af håret. Flasken er på 200 ml, og prisen er lav, så den er nem at have i badet.</p>
-<p>Fordel balsammen fra ørerne og ned, og undgå hovedbunden, hvis dit hår hurtigt bliver fedtet ved rødderne.</p>
+<p>Jo længere håret bliver, jo mere slid har spidserne været udsat for. Gliss Supreme Length er en balsam, der er udviklet specielt til langt hår, som hurtigt bliver tørt eller skadet, og formlen indeholder et biotinkompleks.</p>
+<p>Den skal især bruges i længderne og spidserne, hvor håret har mest brug for pleje, og hvor filtre typisk opstår. Flasken er på 200 ml, og prisen er blandt de laveste i guiden, så den er nem at have stående i badet til hver hårvask.</p>
+<p>Fordel balsammen fra ørerne og ned, og red håret igennem med en bred kam, mens den sidder i. Så går udredningen lettere, og du river mindre i håret.</p>
 HTML,
-			'good'    => [ 'Langt hår', 'Hår, der filtrer let', 'Dig, der gror håret ud' ],
+			'good'    => [ 'Langt hår', 'Tørre og slidte spidser', 'Dig, der gror håret ud' ],
 			'less'    => [ 'Meget kort hår med lidt behov for udredning' ],
 		],
 		[
