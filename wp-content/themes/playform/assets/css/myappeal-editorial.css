@@ -638,3 +638,10 @@ main > .ma-seo:last-child { margin-bottom: 0; }
 .rel__col a { text-decoration: none; }
 .rel__col a:hover { color: var(--ma-pink); }
 .faq summary svg { color: var(--ma-pink); }
+
+/* Tilbudsbaren (14. dec. 2026): lys accentfarve, sort tekst, sort knap. */
+.campaign-bar.campaign-bar--deals { background: color-mix(in srgb, var(--accent) 16%, #fff); color: #0B0B0A; border-bottom: 1px solid color-mix(in srgb, var(--accent) 28%, #fff); }
+.campaign-bar--deals .campaign-bar__track, .campaign-bar--deals .campaign-bar__track:hover, .campaign-bar--deals .campaign-bar__track:focus { color: #0B0B0A; }
+.campaign-bar--deals .campaign-bar__item b, .campaign-bar--deals .campaign-bar__track:hover .campaign-bar__item b { color: #0B0B0A; }
+.campaign-bar--deals .campaign-bar__btn { background: #0B0B0A; color: #fff; }
+.campaign-bar--deals .campaign-bar__btn:hover, .campaign-bar--deals .campaign-bar__btn:focus-visible { background: var(--accent); color: var(--on-accent, #fff); }
